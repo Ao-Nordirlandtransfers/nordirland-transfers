@@ -1,5 +1,21 @@
 [
   {
+    "id": "190968-None-5010-02.12.2026",
+    "date": "02.12.2026",
+    "player_id": "190968",
+    "player": "Adrian McDead",
+    "pos": "ST",
+    "strength": "5.4",
+    "age": 18,
+    "nationality": "Schottland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Ballymoney Soccer",
+    "to_club_id": "5010",
+    "is_loan": false,
+    "detected_at": "2026-12-02T02:06:18.899584+00:00"
+  },
+  {
     "id": "116404-None-4660-27.11.2026",
     "date": "27.11.2026",
     "player_id": "116404",

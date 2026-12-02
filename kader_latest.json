@@ -1,5 +1,5 @@
 {
-  "date": "01.12.2026",
+  "date": "02.12.2026",
   "clubs": {
     "4668": [
       {
@@ -507,7 +507,7 @@
         "player": "Jason Mangall",
         "pos": "RM",
         "strength": "6.4",
-        "age": 20,
+        "age": 21,
         "nationality": "Nordirland"
       },
       {
@@ -2201,6 +2201,14 @@
         "nationality": "Nordirland"
       },
       {
+        "player_id": "190968",
+        "player": "Adrian McDead",
+        "pos": "ST",
+        "strength": "5.4",
+        "age": 18,
+        "nationality": "Schottland"
+      },
+      {
         "player_id": "186468",
         "player": "Alfred Rich",
         "pos": "ST",
@@ -2295,7 +2303,7 @@
         "player": "Kieron Cannel",
         "pos": "RV",
         "strength": "2.3",
-        "age": 22,
+        "age": 23,
         "nationality": "Nordirland"
       },
       {
@@ -2319,7 +2327,7 @@
         "player": "Martin Groark",
         "pos": "LV",
         "strength": "3.4",
-        "age": 23,
+        "age": 24,
         "nationality": "Nordirland"
       },
       {
@@ -2423,7 +2431,7 @@
         "player": "Stewart Cowburn",
         "pos": "ST",
         "strength": "5.3",
-        "age": 20,
+        "age": 21,
         "nationality": "Schottland"
       },
       {
