@@ -185,6 +185,14 @@
         "strength": "3.0",
         "age": 18,
         "nationality": "Nordirland"
+      },
+      {
+        "player_id": "192037",
+        "player": "Frazer Lyle",
+        "pos": "ST",
+        "strength": "3.0",
+        "age": 19,
+        "nationality": "Nordirland"
       }
     ],
     "4660": [
@@ -751,7 +759,7 @@
         "player": "Chris Gillson",
         "pos": "TW",
         "strength": "3.2",
-        "age": 22,
+        "age": 23,
         "nationality": "Nordirland"
       },
       {

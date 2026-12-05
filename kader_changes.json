@@ -1,5 +1,21 @@
 [
   {
+    "id": "192037-None-4668-05.12.2026",
+    "date": "05.12.2026",
+    "player_id": "192037",
+    "player": "Frazer Lyle",
+    "pos": "ST",
+    "strength": "3.0",
+    "age": 19,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Crusaders FV",
+    "to_club_id": "4668",
+    "is_loan": false,
+    "detected_at": "2026-12-05T14:11:32.191022+00:00"
+  },
+  {
     "id": "190968-None-5010-02.12.2026",
     "date": "02.12.2026",
     "player_id": "190968",

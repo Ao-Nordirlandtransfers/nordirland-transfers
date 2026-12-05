@@ -1,5 +1,22 @@
 [
   {
+    "id": "192037-None-4668-05.12.2026",
+    "pos": "ST",
+    "player": "Frazer Lyle",
+    "player_id": "192037",
+    "strength": "3.0",
+    "age": 19,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Crusaders FV",
+    "to_club_id": "4668",
+    "date": "05.12.2026",
+    "is_loan": false,
+    "scraped_at": "2026-12-05T14:11:35.308462+00:00",
+    "nachgetragen": true
+  },
+  {
     "id": "190968-5100-5010-02.12.2026",
     "pos": "ST",
     "player": "A. McDead",
