@@ -1,5 +1,21 @@
 [
   {
+    "id": "192083-None-4668-10.12.2026",
+    "date": "10.12.2026",
+    "player_id": "192083",
+    "player": "Mark Henry Calaway",
+    "pos": "ZM",
+    "strength": "3.9",
+    "age": 17,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Crusaders FV",
+    "to_club_id": "4668",
+    "is_loan": false,
+    "detected_at": "2026-12-10T11:10:11.691854+00:00"
+  },
+  {
     "id": "192037-None-4668-05.12.2026",
     "date": "05.12.2026",
     "player_id": "192037",

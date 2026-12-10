@@ -1,5 +1,22 @@
 [
   {
+    "id": "192083-None-4668-09.12.2026",
+    "pos": "ZM",
+    "player": "Mark Henry Calaway",
+    "player_id": "192083",
+    "strength": "3.9",
+    "age": 17,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Crusaders FV",
+    "to_club_id": "4668",
+    "date": "09.12.2026",
+    "is_loan": false,
+    "scraped_at": "2026-12-10T11:10:14.044179+00:00",
+    "nachgetragen": true
+  },
+  {
     "id": "192037-None-4668-05.12.2026",
     "pos": "ST",
     "player": "Frazer Lyle",
