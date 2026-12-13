@@ -1,5 +1,5 @@
 {
-  "date": "12.12.2026",
+  "date": "13.12.2026",
   "clubs": {
     "4668": [
       {
@@ -1267,7 +1267,7 @@
         "player": "Adrian Dibben",
         "pos": "ST",
         "strength": "7.7",
-        "age": 32,
+        "age": 33,
         "nationality": "Nordirland"
       },
       {
@@ -2061,6 +2061,14 @@
         "strength": "6.7",
         "age": 22,
         "nationality": "Nordirland"
+      },
+      {
+        "player_id": "140447",
+        "player": "Thomas Monnee",
+        "pos": "ST",
+        "strength": "6.3",
+        "age": 32,
+        "nationality": "Norwegen"
       }
     ],
     "5010": [
