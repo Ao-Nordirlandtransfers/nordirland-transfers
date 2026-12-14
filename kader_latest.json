@@ -1,5 +1,5 @@
 {
-  "date": "13.12.2026",
+  "date": "14.12.2026",
   "clubs": {
     "4668": [
       {
@@ -1259,7 +1259,7 @@
         "player": "Aage Mørkøre",
         "pos": "ZM",
         "strength": "3.9",
-        "age": 19,
+        "age": 20,
         "nationality": "Färöer"
       },
       {
@@ -1893,6 +1893,14 @@
         "strength": "6.6",
         "age": 21,
         "nationality": "Äquatorial-Guinea"
+      },
+      {
+        "player_id": "192125",
+        "player": "Antonios Nikopolidis",
+        "pos": "TW",
+        "strength": "6.0",
+        "age": 20,
+        "nationality": "Griechenland"
       },
       {
         "player_id": "185723",
@@ -2967,7 +2975,7 @@
         "player": "Volker Maisel",
         "pos": "TW",
         "strength": "8.0",
-        "age": 32,
+        "age": 33,
         "nationality": "Deutschland"
       },
       {

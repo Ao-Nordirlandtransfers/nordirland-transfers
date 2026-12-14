@@ -1,5 +1,22 @@
 [
   {
+    "id": "192125-None-5013-14.12.2026",
+    "pos": "TW",
+    "player": "Antonios Nikopolidis",
+    "player_id": "192125",
+    "strength": "6.0",
+    "age": 20,
+    "nationality": "Griechenland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Brantwood FV",
+    "to_club_id": "5013",
+    "date": "14.12.2026",
+    "is_loan": false,
+    "scraped_at": "2026-12-14T02:24:33.424978+00:00",
+    "nachgetragen": true
+  },
+  {
     "id": "140447-633-5013-13.12.2026",
     "pos": "ST",
     "player": "T. Monnee",
