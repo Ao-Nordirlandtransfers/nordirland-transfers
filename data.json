@@ -1,5 +1,22 @@
 [
   {
+    "id": "192232-None-5014-02.01.2027",
+    "pos": "ST",
+    "player": "Chris M. Luther",
+    "player_id": "192232",
+    "strength": "5.4",
+    "age": 17,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Moyola Place",
+    "to_club_id": "5014",
+    "date": "02.01.2027",
+    "is_loan": false,
+    "scraped_at": "2027-01-02T17:18:21.287913+00:00",
+    "nachgetragen": true
+  },
+  {
     "id": "192125-None-5013-14.12.2026",
     "pos": "TW",
     "player": "Antonios Nikopolidis",

@@ -1,5 +1,21 @@
 [
   {
+    "id": "192232-None-5014-02.01.2027",
+    "date": "02.01.2027",
+    "player_id": "192232",
+    "player": "Chris M. Luther",
+    "pos": "ST",
+    "strength": "5.4",
+    "age": 17,
+    "nationality": "Nordirland",
+    "from_club": "außerhalb Nordirland1",
+    "from_club_id": null,
+    "to_club": "Moyola Place",
+    "to_club_id": "5014",
+    "is_loan": false,
+    "detected_at": "2027-01-02T17:18:18.662492+00:00"
+  },
+  {
     "id": "165204-None-4660-01.01.2027",
     "date": "01.01.2027",
     "player_id": "165204",
